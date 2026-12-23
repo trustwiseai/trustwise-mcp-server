@@ -492,9 +492,9 @@ def cost_metric(
     number_of_queries: int,
     total_prompt_tokens: int,
     total_completion_tokens: int,
-    total_tokens: int = None,
-    instance_type: str = None,
-    average_latency: float = None,
+    total_tokens: int | None = None,
+    instance_type: str | None = None,
+    average_latency: float | None = None,
 ) -> CostResponse:
     """
     Trustwise Metric (cost): Evaluate the cost of a response.
